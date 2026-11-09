@@ -44,7 +44,9 @@ export declare const getProductAttributes: (item: NegotiableQuoteItemModel, opti
 /**
  * Get configurations for an item (bundle, configurable, customizable options)
  */
-export declare const getConfigurations: (item: NegotiableQuoteItemModel, options: ItemFormatterOptions) => any;
+export declare const getConfigurations: (item: NegotiableQuoteItemModel, options: ItemFormatterOptions) => {
+    [x: string]: any;
+} | undefined;
 /**
  * Get total excluding tax component for an item
  */
